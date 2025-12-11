@@ -1,7 +1,7 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 
-namespace DesktopTaskManager.ViewModels;
+namespace DesktopTaskManagerDotnet.ViewModels;
 
-public abstract class ViewModelBase : ObservableObject
+public class ViewModelBase : ObservableObject
 {
 }
